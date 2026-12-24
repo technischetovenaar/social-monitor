@@ -1,12 +1,12 @@
 {
     "status": "success",
-    "updated": "2026-12-24T16:48:40.452190Z",
+    "updated": "2026-12-24T21:40:59.717593Z",
     "platforms": {
         "tiktok": {
             "the.hangout.alkmaar": {
-                "followers": 913,
+                "followers": 915,
                 "following": 93,
-                "heart_count": 21300,
+                "heart_count": 21400,
                 "video_count": 110
             }
         },
